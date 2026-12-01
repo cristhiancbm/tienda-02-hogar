@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CasaViva | Hogar y Cocina</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="CasaViva inicio">
+        <svg class="logo-svg" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 3 L30 15 L27 15 L27 29 L5 29 L5 15 L2 15 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="13" y="20" width="6" height="9" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">CasaViva</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Buscar en hogar..." aria-label="Buscar productos" />
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="all">Todas las categorías</option>
+          <option value="cocina">Cocina</option>
+          <option value="organizacion">Organización</option>
+          <option value="textil">Textil</option>
+          <option value="iluminacion">Iluminación</option>
+          <option value="bebidas">Bebidas</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Tu hogar, más cómodo y funcional</h1>
+      <p>Utensilios, decoración y soluciones para cada rincón de tu casa.</p>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <h2 class="section-title">Catálogo de productos</h2>
+      <div class="product-grid">
+        <article class="product-card" data-sku="HOG-001" data-category="cocina">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/c06c4a?text=Cafetera" alt="Cafetera" />
+          <span class="product-sku">HOG-001</span>
+          <h2 class="product-name">Cafetera de Goteo 12 Tazas</h2>
+          <span class="product-category">Cocina</span>
+          <span class="product-price" data-price="129.90">$ 129.90</span>
+          <span class="product-stock">Disponible (15 unidades)</span>
+          <p class="product-description">Cafetera eléctrica con jarra de vidrio, filtro reutilizable y función de mantenimiento de calor.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-002" data-category="cocina">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/5a7a5a?text=Licuadora" alt="Licuadora" />
+          <span class="product-sku">HOG-002</span>
+          <h2 class="product-name">Licuadora de Alta Potencia 1500W</h2>
+          <span class="product-category">Cocina</span>
+          <span class="product-price" data-price="89.00">Bs. 89,00</span>
+          <span class="product-stock">Disponible (20 unidades)</span>
+          <p class="product-description">Licuadora con vaso de vidrio de 1.5L, 6 cuchillas de acero inoxidable y 3 velocidades.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-003" data-category="cocina">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/c06c4a?text=Sarten" alt="Sartén" />
+          <span class="product-sku">HOG-003</span>
+          <h2 class="product-name">Sartén Antiadherente 28cm</h2>
+          <span class="product-category">Cocina</span>
+          <span class="product-price" data-price="34.50">€ 34,50</span>
+          <span class="product-stock">Disponible (32 unidades)</span>
+          <p class="product-description">Sartén con recubrimiento antiadherente libre de PFOA, apta para inducción y lavavajillas.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-004" data-category="cocina">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/5a7a5a?text=Cuchillos" alt="Juego de cuchillos" />
+          <span class="product-sku">HOG-004</span>
+          <h2 class="product-name">Juego de Cuchillos 6 Piezas</h2>
+          <span class="product-category">Cocina</span>
+          <span class="product-price" data-price="59.99">$59.99</span>
+          <span class="product-stock">Pocas unidades (5)</span>
+          <p class="product-description">Set de cuchillos de acero inoxidable con bloque de madera y afilador incluido.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-005" data-category="iluminacion">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/c06c4a?text=Lampara" alt="Lámpara de escritorio" />
+          <span class="product-sku">HOG-005</span>
+          <h2 class="product-name">Lámpara de Escritorio LED Regulable</h2>
+          <span class="product-category">Iluminación</span>
+          <span class="product-price" data-price="42.00">$42.00</span>
+          <span class="product-stock">Disponible (11 unidades)</span>
+          <p class="product-description">Lámpara LED con brazo flexible, 3 niveles de brillo y puerto USB para carga de dispositivos.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-006" data-category="organizacion">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/5a7a5a?text=Organizador" alt="Organizador" />
+          <span class="product-sku">HOG-006</span>
+          <h2 class="product-name">Organizador de Cajones Modular</h2>
+          <span class="product-category">Organización</span>
+          <span class="product-price" data-price="19.99">$19.99</span>
+          <span class="product-stock">Disponible (40 unidades)</span>
+          <p class="product-description">Set de 4 compartimentos de plástico resistente para organizar cubiertos y utensilios.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-007" data-category="textil">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/c06c4a?text=Toallas" alt="Toallas" />
+          <span class="product-sku">HOG-007</span>
+          <h2 class="product-name">Set de Toallas de Baño 4 Piezas</h2>
+          <span class="product-category">Textil</span>
+          <span class="product-price" data-price="39.90">$39.90</span>
+          <span class="product-stock">Disponible (25 unidades)</span>
+          <p class="product-description">Toallas 100% algodón de alta absorción, suaves y resistentes al lavado frecuente.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-008" data-category="cocina">
+          <div class="product-badge badge-out">Agotado</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/5a7a5a?text=Vajilla" alt="Vajilla" />
+          <span class="product-sku">HOG-008</span>
+          <h2 class="product-name">Vajilla de Porcelana 18 Piezas</h2>
+          <span class="product-category">Cocina</span>
+          <span class="product-price" data-price="79.99">$79.99</span>
+          <span class="product-stock">Agotado (0 unidades)</span>
+          <p class="product-description">Set de vajilla para 6 personas con platos llanos, hondos y tazas. Diseño minimalista.</p>
+          <button class="btn-add" disabled>Agotado</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-009" data-category="bebidas">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/c06c4a?text=Botella+Termica" alt="Botella térmica" />
+          <span class="product-sku">HOG-009</span>
+          <h2 class="product-name">Botella Térmica Acero Inoxidable 500ml</h2>
+          <span class="product-category">Bebidas</span>
+          <span class="product-price" data-price="28.90">$ 28.90</span>
+          <span class="product-stock">Disponible (14 unidades)</span>
+          <p class="product-description">Botella térmica de doble pared que mantiene bebidas frías o calientes por hasta 12 horas. Tapa hermética.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="HOG-010" data-category="organizacion">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/faf6f1/5a7a5a?text=Alfombra" alt="Alfombra" />
+          <span class="product-sku">HOG-010</span>
+          <h2 class="product-name">Alfombra de Cocina Antideslizante</h2>
+          <span class="product-category">Organización</span>
+          <span class="product-price" data-price="24.99">$24.99</span>
+          <span class="product-stock">Disponible (17 unidades)</span>
+          <p class="product-description">Alfombra ergonómica con superficie fácil de limpiar y base antideslizante para cocina.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-inner">
+      <div>
+        <h3>CasaViva</h3>
+        <p>Hogar y cocina con estilo.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: hola@casaviva.example</p>
+        <p>Tel: +591 70000002</p>
+      </div>
+      <div>
+        <p>&copy; 2026 CasaViva. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
